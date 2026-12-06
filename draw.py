@@ -250,7 +250,9 @@ def icon(kind, x, y, s):
         d.rounded_rectangle([x+6*u, cy-9*u, x+40*u, cy+13*u], radius=8, fill=ink)
         d.ellipse([x+30*u, cy-4*u, x+35*u, cy+1*u], fill=(240,160,30))
         d.ellipse([x+34*u, cy+2*u, x+39*u, cy+7*u], fill=(31,95,168))
-        d.rectangle([x+11*u, cy-2*u, x+19*u, cy+3*u], fill=(255,255,255))
+        # D-pad cross
+        d.rectangle([x+13*u, cy-5*u, x+17*u, cy+7*u], fill=(255,255,255))
+        d.rectangle([x+10*u, cy-1*u, x+20*u, cy+3*u], fill=(255,255,255))
     elif kind == "waves":
         for i in range(3):
             yy = y + (14 + i * 9) * u
