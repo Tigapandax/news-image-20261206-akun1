@@ -1,7 +1,8 @@
 # Sunday 6 December 2026 — The World in One Page
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-news--image--20261206-blue)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
-[![GitHub repo](https://img.shields.io/badge/GitHub-Tigapandax%2Fnews--image--20261206--akun1-black)](https://github.com/Tigapandax/news-image-20261206-akun1?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/Tigapandax/news-image-20261206-akun1/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/Tigapandax/news-image-20261206-akun1/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 One 1024×1024 image summing up **Sunday 6 December 2026** world news:
@@ -44,4 +45,4 @@ python3 draw.py         # redraw entry.png from scratch (Pillow)
 - `SOURCES.md` — per-panel sources with dates and URLs
 
 ---
-Built for [make.fun](https://make.fun/bounty/news-image-20261206?ref=ez8ygcr2) · account 1 (@lucky-coyote-10)
+Built for [make.fun](https://make.fun/?ref=ez8ygcr2&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206) · account 1 (@lucky-coyote-10)
